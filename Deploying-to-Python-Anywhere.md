@@ -1,13 +1,20 @@
 1. Copy all your working Python programs to your GITHub repository.<br/>
 2. Login to Python Anywhere.<br/>
-From PA environment, click ‘$ Bash’ button from New Console section.
-Just to check your current working directory, enter pwd in the command line (optional).
-Enter this statement in command line, to make Virtual Environment.
-mkvirtualenv --python=/usr/bin/python3.4 env
-Enter this statement in command line, to install Flask
-pip install flask
-Copy or clone your Project GIT hub directory using this command git clone https://github.com/MyUsername/FlaskIntro.git 
-Go to PA dashboard, then click ‘Web’ from the main menu.
+3. From PA environment, click ‘$ Bash’ button from New Console section.<br/>
+4. Enter this statement in command line, to make Virtual Environment.
+mkvirtualenv --python=/usr/bin/python3.6 env (note: assuming you are using python3.6)
+5. Install prerequisites<br/>
+* pip3 install Flask
+* pip3 install chatterbot 
+* pip3 install SQLAlchemy
+5. Clone your Project GIT hub directory using this command<br/> 
+git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/codesydney/OP107.git)
+
+
+
+
+
+6.Go to PA dashboard, then click ‘Web’ from the main menu.
 Click ‘Add a New Web App’ button, ignore the upgrade option, click ‘Next’.
 Select ‘Manual Configuration'. 
 Select ‘Python 3.4’ 
