@@ -1,5 +1,5 @@
-Clone or copy all your working Python programs in your GITHub repository.
-Login to Python Anywhere.
+1. Copy all your working Python programs to your GITHub repository.<br/>
+2. Login to Python Anywhere.<br/>
 From PA environment, click ‘$ Bash’ button from New Console section.
 Just to check your current working directory, enter pwd in the command line (optional).
 Enter this statement in command line, to make Virtual Environment.
