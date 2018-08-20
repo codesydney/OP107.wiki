@@ -1,14 +1,14 @@
 1. Copy all your working Python programs to your GITHub repository.<br/>
 2. Login to Python Anywhere.<br/>
 3. From PA environment, click ‘$ Bash’ button from New Console section.<br/>
-4. Enter this statement in command line, to make Virtual Environment.
-mkvirtualenv --python=/usr/bin/python3.6 env (note: assuming you are using python3.6)
+4. Enter this statement in command line, to make Virtual Environment.<br/>
+mkvirtualenv --python=/usr/bin/python3.6 env (note: assuming you are using python3.6)<br/>
 5. Install prerequisites<br/>
-* pip3 install Flask
-* pip3 install chatterbot 
-* pip3 install SQLAlchemy
+* pip3 install Flask<br/>
+* pip3 install chatterbot<br/> 
+* pip3 install SQLAlchemy<br/>
 5. Clone your Project GIT hub directory using this command<br/> 
-git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/codesydney/OP107.git)
+git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/codesydney/OP107.git)<br/>
 
 
 
