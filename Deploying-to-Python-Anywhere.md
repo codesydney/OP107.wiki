@@ -16,10 +16,8 @@ git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/c
 11. Web app will be set up.<br/>
 12. Under Virtualenv,type 'env' and tick.<br/>
 13. Under Code -> WSGI Configuration file, put the below. <br/>
-import sys
-
-path = '/home/codesydney/OP107'<br/>
+import sys<br/>
+path = '/home/codesydneychatterbot/OP107'<br/>
 if path not in sys.path:<br/>
     sys.path.append(path)<br/>
-
-from app import app as application
+from app import app as application<br/>
