@@ -9,14 +9,13 @@ mkvirtualenv --python=/usr/bin/python3.6 env (note: assuming you are using pytho
 * pip3 install Flask<br/>
 * pip3 install chatterbot<br/> 
 * pip3 install SQLAlchemy<br/>
+7.Go to PA dashboard, then click ‘Web’ from the main menu.<br/>
+8. Click ‘Add a New Web App’ button, ignore the upgrade option, click ‘Next’.<br/>
+9. Select ‘Manual Configuration'.<br/> 
+10. Select ‘Python 3.6’.<br/>
+11. Web app will be set up.<br/>
+12. Under Virtualenv,type 'env' and tick.
 
-
-
-
-6.Go to PA dashboard, then click ‘Web’ from the main menu.
-Click ‘Add a New Web App’ button, ignore the upgrade option, click ‘Next’.
-Select ‘Manual Configuration'. 
-Select ‘Python 3.4’ 
 Enter this directory location and the main controller file, then click ‘Next’ 
 /home/MyUsername/flaskintro/app.py
 Note: Your web application is now published live.
