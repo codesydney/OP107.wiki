@@ -9,7 +9,8 @@ mkvirtualenv --python=/usr/bin/python3.6 env<br/>
 * pip3 install Flask<br/>
 * pip3 install chatterbot<br/> 
 * pip3 install SQLAlchemy<br/>
-7.Go to PA dashboard, then click ‘Web’ from the main menu.<br/>
+
+7. Go to PA dashboard, then click ‘Web’ from the main menu.<br/>
 8. Click ‘Add a New Web App’ button, ignore the upgrade option, click ‘Next’.<br/>
 9. Select ‘Manual Configuration'.<br/> 
 10. Select ‘Python 3.6’.<br/>
