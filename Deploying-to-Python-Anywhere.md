@@ -16,8 +16,8 @@ git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/c
 13. Under Code -> WSGI Configuration file, put the below. <br/>
 import sys
 
-path = '/home/codesydney/OP107'
-if path not in sys.path:
-    sys.path.append(path)
+path = '/home/codesydney/OP107'<br/>
+if path not in sys.path:<br/>
+    sys.path.append(path)<br/>
 
 from app import app as application
