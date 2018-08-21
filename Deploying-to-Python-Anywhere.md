@@ -12,19 +12,12 @@ git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/c
 9. Select ‘Manual Configuration'.<br/> 
 10. Select ‘Python 3.6’.<br/>
 11. Web app will be set up.<br/>
-12. Under Virtualenv,type 'env' and tick.
-
-Enter this directory location and the main controller file, then click ‘Next’ 
-/home/MyUsername/flaskintro/app.py
-Note: Your web application is now published live.
-Check the WSGI configuration file, be sure that these statements exist. 
+12. Under Virtualenv,type 'env' and tick.<br/>
+13. Under Code -> WSGI Configuration file, put the below. <br/>
 import sys
 
-project_home = '/home/myUsername/flaskintro'
-if project_home not in sys.path:
-sys.path = [project_home] + sys.path
+path = '/home/codesydney/OP107'
+if path not in sys.path:
+    sys.path.append(path)
 
 from app import app as application
-
-Your website is now live, go to your browser to check.
-http://myUsername.pythonanywhere.com
