@@ -1,15 +1,14 @@
 1. Copy all your working Python programs to your GITHub repository.<br/>
 2. Login to Python Anywhere.<br/>
 3. From PA environment, click ‘$ Bash’ button from New Console section.<br/>
-4. Clone your Project GIT hub directory using this command<br/> 
-git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/codesydney/OP107.git)<br/>
-5. Set Virtual Environment.<br/>
-mkvirtualenv --python=/usr/bin/python3.6 env<br/>
-6. Install prerequisites<br/>
+4. Set Virtual Environment.<br/>
+mkvirtualenv --python=/usr/bin/python3.4 env<br/>
+5. Install prerequisites<br/>
 * pip3 install Flask<br/>
 * pip3 install chatterbot<br/> 
 * pip3 install SQLAlchemy<br/>
-
+6. Clone your Project GIT hub directory using this command<br/> 
+git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/codesydney/OP107.git)<br/>
 7. Go to PA dashboard, then click ‘Web’ from the main menu.<br/>
 8. Click ‘Add a New Web App’ button, ignore the upgrade option, click ‘Next’.<br/>
 9. Select ‘Manual Configuration'.<br/> 
