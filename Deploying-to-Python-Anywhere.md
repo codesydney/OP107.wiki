@@ -3,6 +3,8 @@
 3. From PA environment, click ‘$ Bash’ button from New Console section.<br/>
 4. Clone your Project GIT hub directory using this command<br/> 
 git clone https://github.com/MyUsername/projectname.git(eg. https://github.com/codesydney/OP107.git)<br/>
+5. Set Virtual Environment.<br/>
+mkvirtualenv --python=/usr/bin/python3.6 env<br/>
 6. Install prerequisites<br/>
 * pip3 install Flask<br/>
 * pip3 install chatterbot<br/> 
